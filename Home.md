@@ -7,6 +7,12 @@ Text (console/cli) game. Can you find enough magic rings and incriminating docum
 ### Creating pages manually
 If you prefer to not use the automatic generator, push a branch named `gh-pages` to your repository to create a page manually. In addition to supporting regular HTML content, GitHub Pages support Jekyll, a simple, blog aware static site generator. Jekyll makes it easy to create site-wide headers and footers without having to copy them across every page. It also offers intelligent blog support and other advanced templating features.
 
+### Support or Contact
+IRC: Quakenet IRC network - #Zank
+[Bugs, TODO, and Feature Requests](https://github.com/andy5995/Zank/issues)
+[Forums](https://sourceforge.net/p/zank/discussion/)
+
 ### Authors and Contributors
 Andy Alt (@andy5995)
 @mzdelong0
+
