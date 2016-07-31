@@ -1,1 +1,1 @@
-[Releases](https://github.com/andy5995/Zank/releases)
+[Download Zank](https://github.com/andy5995/Zank/releases)
