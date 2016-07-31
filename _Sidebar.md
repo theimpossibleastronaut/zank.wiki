@@ -1,1 +1,1 @@
-New Sidebar
+[Releases](https://github.com/andy5995/Zank/releases)
