@@ -1,5 +1,5 @@
 ### About
-Text (console/cli) game. Can you find enough magic rings and incriminating documents to indict and retire all the politicians before your HP runs out?
+Text-based adventure game; can you find enough magic rings and incriminating documents to indict and retire all the politicians before your HP runs out?
 
 [Screenshots](https://github.com/andy5995/Zank/tree/master/screenshots)
 
