@@ -9,6 +9,6 @@ Text-based adventure game; can you find enough magic rings and incriminating doc
 * IRC: [Quakenet IRC network - #Zank](http://webchat.quakenet.org/?nick=Zuser_&channels=Zank)
 
 ### Authors and Contributors
-Andy Alt (@andy5995)
-@mzdelong0
+* [Andy Alt](https://github.com/andy5995)
+* [mzdelong0](https://github.com/mzdelong0)
 
