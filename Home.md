@@ -8,7 +8,7 @@ Text-based adventure game; can you find enough magic rings and incriminating doc
 ### Support or Contact
 * [Bugs, TODO, and Feature Requests](https://github.com/andy5995/Zank/issues)
 * [Forums](http://ost.io/@andy5995/Zank)
-* IRC: [Quakenet IRC network - #Zank](http://webchat.quakenet.org/?channels=Zank)
+* Gitter: https://gitter.im/Zank-dev/Lobby
 
 ### Authors and Contributors
 * [Andy Alt](https://github.com/andy5995)
