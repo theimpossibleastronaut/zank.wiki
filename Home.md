@@ -12,4 +12,5 @@ Text-based adventure game; can you find enough magic rings and incriminating doc
 ### Authors and Contributors
 * [Andy Alt](https://github.com/andy5995)
 * [mzdelong0](https://github.com/mzdelong0)
+* [Martijn de Boer](https://github.com/sexybiggetje/)
 
