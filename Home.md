@@ -7,7 +7,7 @@ Text-based adventure game; can you find enough magic rings and incriminating doc
 
 ### Support or Contact
 * [Bugs, TODO, and Feature Requests](https://github.com/theimpossibleastronaut/Zank/issues)
-* Matrix (chat): https://matrix.to/#/!fxFvxhBDUCswKqaLYb:matrix.org
+* Discussions: https://github.com/theimpossibleastronaut/zank/discussions
 
 ### Authors and Contributors
 * [Andy Alt](https://github.com/andy5995)
